@@ -34,6 +34,10 @@ Similarly the SaSS files output name is set to `css/masters.css` with no fingerp
 ### Production mode
 Running the `bin/build` mode now also triggers the webpack bundle trigger as well. To bundle the correct production version then `NODE_ENV` file is set to production in the rake build process [see here](https://github.com/chapmanu/cascade-assets/pull/680/files#diff-fc8710b9801df28d74bc6315d70b5278) which uses [the production environment config](https://github.com/chapmanu/cascade-assets/pull/680/files#diff-2f0be8bdcc2ac49bb84f6cb05245e696) with the fingerprint being hashed in order to output the file to the appropriate path to prevent css and js files being overwritten to enable correct referencing of previous css and js files in cascade.
 
+### Analysis Mode
+
+Run the command `NODE_ENV=analysis bin/webpack` to see the js file size analysis and breakdown using [Webpack Bundle Analyzer](https://github.com/webpack-contrib/webpack-bundle-analyzer) for initial setup see [medium article](https://medium.com/flatiron-labs/faster-page-loads-90c347ec952f)
+
 ## Images (Development)
 
 Images for development are served out of the images in the folder `app/javascript/images` webpacker will compile the images located here and add them to the `manifest.json` for runtime location in development.
