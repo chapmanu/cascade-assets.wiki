@@ -1,5 +1,9 @@
 # Rails 6
 
+## Install
+
+For first time setup run the command `npm install`. Ruby version is set to 2.7.0 if using rbenv or other ruby version manager. 
+
 ## Javascript
 With the upgrade to Rails 6 webpack is now used as the asset pipeline to bundle and serve Javascript using the webpacker gem. Javascript moving forward can be written in the `app/javascript/src/` directory
 
